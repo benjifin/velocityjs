@@ -1,0 +1,12 @@
+{
+  "name": "velocityjs-demo-v2",
+  "version": "1.0.0",
+  "description": "Demo project using velocityjs 2.0.6",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "velocityjs": "2.0.6"
+  }
+}
